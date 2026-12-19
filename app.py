@@ -99,7 +99,7 @@ DEFAULT_CONFIG = {
     },
     "users": {
         "admin": {
-            "password": hashlib.sha256("adminshihab07".encode()).hexdigest(),
+            "password": hashlib.sha256("codex07".encode()).hexdigest(),
             "role": "admin"
         }
     },
